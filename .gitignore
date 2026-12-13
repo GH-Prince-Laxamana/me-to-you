@@ -1,0 +1,11 @@
+# editor / agent tooling, not part of the site
+.agents/
+.claude/
+skills-lock.json
+
+# OS + editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.tmp
